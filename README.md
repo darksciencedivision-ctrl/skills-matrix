@@ -67,4 +67,4 @@ The systems that govern them should not be.
 ## License
 
 This repository documents skills and methodology.  
-All original content is © Samuel Lawson.
+All original content is © Sam Flynn.
