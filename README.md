@@ -1,7 +1,7 @@
-﻿# Technical Skills Matrix
+# Technical Skills Matrix
 
-This repository documents my core technical competencies across AI systems engineering, deterministic infrastructure design, and reliability-focused architectures.  
-It is intended as a concise, machine-readable reference for collaborators, recruiters, and research partners.
+This repository documents my core technical competencies across AI systems engineering, deterministic infrastructure design, and reliability-focused architectures.
+It is intended as a concise reference for collaborators, recruiters, and research partners.
 
 ---
 
@@ -47,11 +47,21 @@ It is intended as a concise, machine-readable reference for collaborators, recru
 
 ## Related Work
 
-- RRR_DUAL_CYCLE  
-  https://github.com/darksciencedivision-ctrl/RRR_DUAL_CYCLE
+Research design and methodology:
 
-- Dark Science Division  
-  https://github.com/darksciencedivision-ctrl
+- [trajectory-constrained-adversarial-intelligence-nodes](https://github.com/darksciencedivision-ctrl/trajectory-constrained-adversarial-intelligence-nodes) (TCAIN)
+- [adversarial-trajectory-graphs](https://github.com/darksciencedivision-ctrl/adversarial-trajectory-graphs) (ATG)
+- [cognitive-resource-allocation](https://github.com/darksciencedivision-ctrl/cognitive-resource-allocation) (CRA)
+
+Systems architecture:
+
+- [praxis-titan](https://github.com/darksciencedivision-ctrl/praxis-titan)
+
+Orchestration:
+
+- [Neo-V3](https://github.com/darksciencedivision-ctrl/Neo-V3)
+
+Full index: [Dark Science Division](https://github.com/darksciencedivision-ctrl)
 
 ---
 
@@ -59,12 +69,11 @@ It is intended as a concise, machine-readable reference for collaborators, recru
 
 I design hard systems for soft intelligence.
 
-AI models are probabilistic.  
+AI models are probabilistic.
 The systems that govern them should not be.
 
 ---
 
 ## License
 
-This repository documents skills and methodology.  
-All original content is © Sam Flynn.
+© 2026 Samuel Lawson. Released under the MIT License.
